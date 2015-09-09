@@ -1,2 +1,2 @@
-Welcome to the aem-demo-machine wiki!
+Welcome to the AEM Demo Machine wiki!
 
