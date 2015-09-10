@@ -14,10 +14,10 @@ Two options are available to get the AEM Demo Machine installed:
 ## Prerequisites
 
 * MacOS or Windows7/8 or Linux
-    On Windows, please install Cygwin, making sure to include the "curl" package
-Java7 or Java8
-Open a terminal, make sure that "java -version" returns Java version 7 or later
-Note: http://www.jenv.be is a very nice tool to run multiple JDKs on MacOS
+  * On Windows, please install Cygwin, making sure to include the "curl" package
+* Java7 or Java8
+  * Open a terminal, make sure that "java -version" returns Java version 7 or later
+  * Note: http://www.jenv.be is a very nice tool to run multiple JDKs on MacOS
 A simple JRE is sufficient
 Note: If you need to recompile the Java tools shipped with the demo machine, a full JDK is required, compilation will happen automatically if demo.compile=true in build.properties
 AEM
