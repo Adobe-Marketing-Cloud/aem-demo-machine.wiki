@@ -19,16 +19,16 @@ download_communities|Downloads the latest AEM Communities uber from the Adobe in
 download_scorm|Downloads the latest AEM Communities SCORM bundle|None|This is required if you intend to load SCORM compatible content (with tests and quizzes) in AEM Communities for enablement purposes
 download_forms_fp|Downloads the latest AEM Forms addons and Demo site from the Adobe internal servers under ./forms|None|Proceed with caution as not all builds are stable.
 download_livefyre|Downloads the latest AEM/Livefyre integration feature pack|None|Proceed with caution as not all builds are stable
-start|Starts an existing demo configuration using its name|demo.build|
+start|Starts an existing demo configuration using its name|demo.build||
 stop|Stops an existing demo configuration using its name|demo.build|On Unix/MacOS, the target runs a Shell script with a kill -9 instructions, or Windows it runs a TASKKILL.EXE
 configure|Uploads then installs a number of AEM packages into each of the AEM instances for a specific demo configuration|demo.build|The current AEM version is dynamically retrieved and determines where the packages are loaded from (e.g. /dist/packages/aem61 for AEM 6.1). You can add your own set of packages to the default
 infrastructure|Downloads and installs MongoDB, SOLR, MySQL and FFMPEG|None|Caution: This works on MacOS only. MongoDB and SOLR are required when using the demo.srp=MSRP for AEM Communities or/and MongoMK via demo.store=crx3,crx3mongo options. MySQL and FFMPEG are required when using the "AEM Communities" enablement add-on and its SCORM tracking and reporting features.
 backup|Creates a backup of an existing demo configuration using its name|demo.build|The target creates a new .zip file for each AEM instance of the demo configuration. This only works for TarMK based demo environments (doesn't support the crx3, crx3mongo demo.store property)
-restore|Restores a backup of a demo configuration previously backed up, using its name|demo.build	 
+restore|Restores a backup of a demo configuration previously backed up, using its name|demo.build||	 
 archive|Creates a new archived version of the AEM Demo Machine scripts and settings and add-on|None|The target creates a new .zip file, and doesn't include the demo configurations in it
 sites|Loads the Sites demo assets|demo.build|The loaded packages can be found under /dist/sites
 communities|Loads the system with new User Generated Content and Community sites|demo.build|The loaded packages can be found under /dist/communities. Content and site are mostly created from a script (therefore not in a package) out of .csv files under /dist/communities/sites and /dist/communities/content
 assets|Loads the dynamic media demo assets|demo.build|The loaded packages can be found under /dist/assets
 apps|Loads the apps demo assets	demo.build|The loaded packages can be found under /dist/apps
-commerce|Loads the commerce demo assets	demo.build|The loaded packages can be found under /dist/commerce
-livefyre|Loads the Livefyre demo assets	demo.build|The loaded packages can be found under /dist/downloads (use download_livefyre target to get the bits)
+commerce|Loads the commerce demo assets|demo.build|The loaded packages can be found under /dist/commerce
+livefyre|Loads the Livefyre demo assets|demo.build|The loaded packages can be found under /dist/downloads (use download_livefyre target to get the bits)
