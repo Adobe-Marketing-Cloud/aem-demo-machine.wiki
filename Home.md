@@ -10,3 +10,4 @@ Two options are available to get the AEM Demo Machine installed:
 
 1. Clone this GitHub project on your system
 2. [Download](https://drive.google.com/uc?export=download&id=0Bxv8v7smXU9DZGFXZ20wbXVYZm8) the Demo Machine
+## Prerequisites
