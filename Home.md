@@ -11,6 +11,12 @@ Two options are available to get the AEM Demo Machine installed:
 1. Clone this GitHub project on your system
 2. [Download](https://drive.google.com/uc?export=download&id=0Bxv8v7smXU9DZGFXZ20wbXVYZm8) the Demo Machine
 
+## Getting Started
+Double-click on demomachine.jar to get the Demo Machine GUI
+Put a valid AEM license file named license-aem6.properties in the /dist/license folder
+Download or put a valid AEM .jar file in the /dist/bin folder
+Use the "New / Demo Environment" menu option to create your first demo
+
 ## Prerequisites
 
 * MacOS or Windows7/8 or Linux
