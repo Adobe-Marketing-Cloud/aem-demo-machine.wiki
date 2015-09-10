@@ -8,7 +8,7 @@ The AEM Demo Machine accepts a number of options, properties and targets, all do
 # Installation
 Two options are available to get the AEM Demo Machine installed:
 
-1. [Clone](git@github.com:Adobe-Marketing-Cloud/aem-demo-machine.git) this GitHub project on your system
+1. Clone the aem-demo-machine Git project on your system
 2. [Download](https://drive.google.com/uc?export=download&id=0Bxv8v7smXU9DZGFXZ20wbXVYZm8) the Demo Machine
 
 ## Getting Started
