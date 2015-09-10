@@ -25,7 +25,7 @@ Two options are available to get the AEM Demo Machine installed:
   * Open a terminal, make sure that "java -version" returns Java version 7 or later
     * Note: [Jenv](http://www.jenv.be) is a very convenient tool to run multiple JDKs on MacOS
   * A simple JRE is sufficient
-    * Note: If you need to recompile the Java tools shipped with the demo machine, a full JDK is required, compilation will happen automatically if demo.compile=true in build.properties
+    * Note: If you need to recompile the Java tools shipped with the demo machine, a full JDK is required, compilation will happen based on the value of the demo.compile=true property
 AEM
 * At least one CQ or AEM .jar file
   * You can download most releases from the AEM Demo Machine GUI (Download menu option)
