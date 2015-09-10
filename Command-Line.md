@@ -29,6 +29,6 @@ archive|Creates a new archived version of the AEM Demo Machine scripts and setti
 sites|Loads the Sites demo assets|demo.build|The loaded packages can be found under /dist/sites
 communities|Loads the system with new User Generated Content and Community sites|demo.build|The loaded packages can be found under /dist/communities. Content and site are mostly created from a script (therefore not in a package) out of .csv files under /dist/communities/sites and /dist/communities/content
 assets|Loads the dynamic media demo assets|demo.build|The loaded packages can be found under /dist/assets
-apps|Loads the apps demo assets	demo.build|The loaded packages can be found under /dist/apps
+apps|Loads the apps demo assets|demo.build|The loaded packages can be found under /dist/apps
 commerce|Loads the commerce demo assets|demo.build|The loaded packages can be found under /dist/commerce
 livefyre|Loads the Livefyre demo assets|demo.build|The loaded packages can be found under /dist/downloads (use download_livefyre target to get the bits)
