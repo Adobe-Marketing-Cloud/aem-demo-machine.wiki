@@ -31,6 +31,6 @@ The AEM Demo Machine can be experienced from a Graphical User Interface or via C
   * Or you can run the "ant download_snapshot" command which will download the latest AEM build
 * At least one CQ or AEM license file
 * Memory requirements
-  * The default memory settings are designed for 16Gb laptops or servers. Please update the memory settings in build.properties if needed, e.g. for 8Gb laptops:
+  * The default memory settings are designed for 16Gb laptops or servers. Please update the memory settings if needed, e.g. for 8Gb laptops:
     * AdobeAEM.memorymin=512m
     * AdobeAEM.memorymax=1024m
