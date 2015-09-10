@@ -2,8 +2,8 @@ The AEM Demo Machine is delivered as an [ANT](http://ant.apache.org/) project.
 
 Used from a Command Line, the following targets are available:
 
-Target           | Description       | Properties  | Comments                   
--------------    |-------------------| ------------|----------------------
+Target           | Description       |Properties| Comments                   
+-------------    |-------------------|----------|----------------------
 install          | Installs then starts a new demo environment, using a number of properties to configure your new demo instance | demo.build, demo.jar, demo.store, demo.type, demo.srp, demo.license, demo.servicepack | All the properties come with some default values, so they all are optional. See the Samples paragraph for typical usage patterns. For the "ant install" command to work without using the -Ddemo.build parameter, you need to have a file named snapshot.jar under ./dist/bin, unless you update the default demo.jar property value in ./conf/build-personal.properties
 demo|Installs then starts a new demo environment the loads a set of demo packages for typical AEM demos|Same as install|The quickest way to get a full demo environment ready to go! Essentially, this target does install+configure
 demo_sites|Installs then starts a new demo environment optimized for AEM Sites|Same as install|The quickest way to demonstrate all of AEM Sites capabilities. This includes the Site Design Wizard and the Translations.com integration. If you want to include AEM Screens, run the "ant download_sites" target first.
