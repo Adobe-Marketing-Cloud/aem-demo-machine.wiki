@@ -12,6 +12,7 @@ Two options are available to get the AEM Demo Machine installed:
 2. [Download](https://drive.google.com/uc?export=download&id=0Bxv8v7smXU9DZGFXZ20wbXVYZm8) the Demo Machine
 
 ## Getting Started
+The AEM Demo Machine can be experienced from a Graphical User Interface or via Command Line. It is recommended to get started with the Graphical User Interface:
 1. Double-click on demomachine.jar to get the Demo Machine GUI
 2. Put a valid AEM license file named license-aem6.properties in the /dist/license folder
 3. Download or put a valid AEM .jar file in the /dist/bin folder
