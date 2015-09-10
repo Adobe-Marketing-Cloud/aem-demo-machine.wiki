@@ -26,14 +26,11 @@ The AEM Demo Machine can be experienced from a Graphical User Interface or via C
 * Java7 or Java8
   * Open a terminal, make sure that "java -version" returns Java version 7 or later
     * Note: [Jenv](http://www.jenv.be) is a very convenient tool to run multiple JDKs on MacOS
-  * A simple JRE is sufficient
-    * Note: If you need to recompile the Java tools shipped with the demo machine, a full JDK is required, compilation will happen based on the value of the demo.compile=true property
-AEM
 * At least one CQ or AEM .jar file
   * You can download most releases from the AEM Demo Machine GUI (Download menu option)
-  * Running the "ant download_snapshot" command will download the latest AEM build
+  * Or you can run the "ant download_snapshot" command which will download the latest AEM build
 * At least one CQ or AEM license file
-* RAM requirements
+* Memory requirements
   * The default memory settings are designed for 16Gb laptops or servers. Please update the memory settings in build.properties if needed, e.g. for 8Gb laptops:
     * AdobeAEM.memorymin=512m
     * AdobeAEM.memorymax=1024m
