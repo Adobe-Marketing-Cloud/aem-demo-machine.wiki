@@ -10,4 +10,22 @@ Two options are available to get the AEM Demo Machine installed:
 
 1. Clone this GitHub project on your system
 2. [Download](https://drive.google.com/uc?export=download&id=0Bxv8v7smXU9DZGFXZ20wbXVYZm8) the Demo Machine
+
 ## Prerequisites
+
+* MacOS or Windows7/8 or Linux
+    On Windows, please install Cygwin, making sure to include the "curl" package
+Java7 or Java8
+Open a terminal, make sure that "java -version" returns Java version 7 or later
+Note: http://www.jenv.be is a very nice tool to run multiple JDKs on MacOS
+A simple JRE is sufficient
+Note: If you need to recompile the Java tools shipped with the demo machine, a full JDK is required, compilation will happen automatically if demo.compile=true in build.properties
+AEM
+* At least one CQ or AEM .jar file
+Running the "ant download_snapshot" command will download the latest build from Engineering, or you can download official loads from here
+At least one CQ or AEM license file
+You can download a license file from here
+RAM requirements
+The default memory settings are designed for 16Gb laptops or servers. Please update the memory settings in build.properties if needed, e.g. for 8Gb laptops:
+AdobeAEM.memorymin=512m
+AdobeAEM.memorymax=1024m
