@@ -5,6 +5,8 @@ The AEM Demo Machine consists of graphical user interfaces, scripts and packages
 
 The AEM Demo Machine accepts a number of options, properties and targets, all documented in the following paragraphs. It was tested successfully with CQ 5.5, CQ 5.6.1, AEM 6.0, AEM 6.1 and current AEM 6.2 snapshots, on Windows, MacOS and Linux.
 
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/gui-main.png)
+
 # Installation
 Two options are available to get the AEM Demo Machine installed:
 
