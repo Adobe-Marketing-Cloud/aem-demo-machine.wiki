@@ -1,5 +1,7 @@
 The AEM Demo Machine is delivered as an [ANT](http://ant.apache.org/) project.
 
+You can run ANT targets, the most important ones being listed below. For Command Line options, you can use the ANT version shipping with the demo machine (/ant/bin), or your own ANT release equipped with the ant-contrib-1.0b3.jar extension available in the /ant/lib folder. If you want to use the bundled version of ANT, make sure the "execute" permission (chmod 755 * in /ant/bin) are set and that /ant/bin is part of your PATH environment variable.
+
 Used from a Command Line, the following targets are available:
 
 Target|Description                   
