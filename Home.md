@@ -11,7 +11,7 @@ Built on ANT technology, the AEM Demo Machine accepts a number of [properties](P
 Two options are available to get the AEM Demo Machine installed:
 
 1. Clone the aem-demo-machine Git project on your system
-2. [Download](https://drive.google.com/uc?export=download&id=0Bxv8v7smXU9DZGFXZ20wbXVYZm8) the Demo Machine
+2. Download(https://github.com/Adobe-Marketing-Cloud/aem-demo-machine) the Demo Machine from the Git home page
 
 ## Getting Started
 The AEM Demo Machine can be experienced from a Graphical User Interface or via Command Line. It is recommended to get started with the Graphical User Interface:
