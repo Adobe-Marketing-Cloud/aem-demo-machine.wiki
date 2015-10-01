@@ -1,5 +1,8 @@
+Release Date|Type|Description
+------------|----|-----------
 October 1, 2015|Major release| Accommodates AEM Communities 6.1 FP2 and AEM Apps 6.1 FP2 - various other fixes
 September 11, 2015| Major release|New GUI for the Demo Machine and availability via GitHub.com
+
 * August 4, 2015: Major release. Support for AEM Commerce demos (ElasticPath), AEM/Livefyre integration, and prepare the future for AEM 6.2 demos
 * July 25, 2015: Major release. HotFixes (AEM Assets, Sites, Screens, Target). Support for AEM Communities FP1 (Enablement). Better control on Cloud Services initial setup and installation time
 * June 30, 2015: Major release. Includes support for AEM Screens (aka AEM 6.1 Sites FP)
