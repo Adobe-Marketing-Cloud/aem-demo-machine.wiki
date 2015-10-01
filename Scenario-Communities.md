@@ -28,13 +28,19 @@ When running the Demo (Communities) scenario, a "Geometrixx Communities" site ge
 
 Primary forum, activity feeds and file sharing
 
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61.png)
+
 ### AEM 6.1 + FP1
 
 Adds the Enablement features
 
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61-fp1.png)
+
 ### AEM 6.1 + FP2
 
-Adds the Catalog, Blog features
+Adds the Catalog, Blog features and Analytics
+
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61-fp2.png)
 
 ### Enablement Demo Site
 
