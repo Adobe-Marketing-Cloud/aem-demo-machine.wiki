@@ -1,0 +1,1 @@
+By selecting the Demo (Forms) scenario when building a new demo configuration, your environment will be ready for fully fledged Forms demos
