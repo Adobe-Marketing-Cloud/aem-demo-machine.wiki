@@ -1,0 +1,1 @@
+By selecting the "Demo (Communities)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Communities demo, with sample sites and content.
