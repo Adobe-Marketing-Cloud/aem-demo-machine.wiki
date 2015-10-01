@@ -1,0 +1,1 @@
+By selecting the "Demo (Commerce)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Commerce demo, with sample sites and content.
