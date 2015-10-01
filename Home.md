@@ -11,8 +11,8 @@ Built on ANT technology, the AEM Demo Machine accepts a number of [properties](P
 Two options are available to get the AEM Demo Machine installed:
 
 1. Preferably, clone the aem-demo-machine Git project on your system
-Configure your GitHub account for SSH access
-Run the following command: git clone  
+  1. Configure your GitHub account for [SSH access](https://help.github.com/articles/generating-ssh-keys)
+  2. Run the following command: git clone  
 2. Download(https://github.com/Adobe-Marketing-Cloud/aem-demo-machine) the Demo Machine from the Git home page
 
 ## Getting Started
