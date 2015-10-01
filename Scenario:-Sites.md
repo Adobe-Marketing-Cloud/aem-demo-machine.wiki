@@ -1,0 +1,1 @@
+By selecting the "Demo (Sites)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Sites demo, with sample sites and content.
