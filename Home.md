@@ -1,7 +1,7 @@
 Welcome to the AEM Demo Machine wiki!
 
 # Summary
-The AEM Demo Machine consists of a [graphical user interface](User Interface), scripts and packages to install, to manage and to run demos for AEM [Sites](Scenario_Sites), Assets, Communities, Apps and Forms, which in most situations require more setup than starting a QuickStart instance.
+The AEM Demo Machine consists of a [graphical user interface](User Interface), scripts and packages to install, to manage and to run demos for AEM [Sites](Scenario:-Sites), Assets, Communities, Apps and Forms, which in most situations require more setup than starting a QuickStart instance.
 
 Built on ANT technology, the AEM Demo Machine accepts a number of [properties](Properties) and [targets](Command Line). The AEM Demo Machine was tested successfully with CQ 5.5, CQ 5.6.1, AEM 6.0, AEM 6.1 and current AEM 6.2 snapshots, on Windows, MacOS and Linux.
 
