@@ -34,13 +34,13 @@ Primary forum, activity feeds and file sharing
 
 Adds the Enablement features
 
-![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61-fp1.png)
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61fp1.png)
 
 ### AEM 6.1 + FP2
 
 Adds the Catalog, Blog features and Analytics
 
-![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61-fp2.png)
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61fp2.png)
 
 ### Enablement Demo Site
 
