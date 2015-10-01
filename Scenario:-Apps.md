@@ -1,0 +1,1 @@
+By selecting the "Demo (Apps)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Apps demo, with sample sites and content.
