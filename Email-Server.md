@@ -5,3 +5,5 @@ SMTP server is on port 1025 (no SSL)
 POP server is on port 1110 (no SSL)
 
 User name is the email address and password is "password" as usual for the default demo users.
+
+The email server can be started/stopped from the Demo Machine GUI and via the ANT start_james and stop_james targets.
