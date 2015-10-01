@@ -12,7 +12,8 @@ Two options are available to get the AEM Demo Machine installed:
 
 1. Preferably, clone the aem-demo-machine Git project on your system
   1. Configure your GitHub account for [SSH access](https://help.github.com/articles/generating-ssh-keys)
-  2. Run the following command: git clone git@github.com:Adobe-Marketing-Cloud/aem-demo-machine.git
+  2. Run the following command: "git clone git@github.com:Adobe-Marketing-Cloud/aem-demo-machine.git"
+  3. Periodically run the "git pull" command to get the latest updates
 2. [Download](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine) the Demo Machine from the Git home page
 
 ## Getting Started
