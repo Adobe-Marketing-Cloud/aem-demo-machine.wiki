@@ -46,6 +46,8 @@ Adds the Catalog, Blog features and Analytics
 
 You can also download an another "Enablement centric" demo site. In the Demo Machine GUI, select Add-on/Communities/Download Enablement Demo Site (very large file, 4.5GB as it contains all the AEM 6.1 enablement videos!). Then from the Demo Machine GUI, set the "demo.communities.samples.enablement" property to "true" to see this site and the associated content created when building a new demo configuration.
 
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-enablement.png)
+
 ## Configuring existing AEM instances
 If you want to prepare your existing AEM author and publish instances for AEM Communities demo, without having the AEM instances setup by the demo machine:
 - From the Demo Machine GUI, set the "demo.external" to "true"
