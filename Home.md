@@ -25,7 +25,7 @@ The AEM Demo Machine can be experienced from a Graphical User Interface or via C
 4. Configure your personal [properties](Properties), including the [integrations](Integrations) credentials and your Adobe ID user and password (for PackageShare downloads)
 5. Use the "New / Demo Environment" menu option to create your first demo
 
-(See a detailed walkthrough for AEM Communities)[https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/wiki/Scenario-Communities#detailed-installation-walkthrough]
+[See a detailed walkthrough for AEM Communities](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/wiki/Scenario-Communities#detailed-installation-walkthrough)
 
 ## Prerequisites
 
