@@ -62,7 +62,8 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 2. Put an AEM license file under /dist/license folder and make sure it says “license-aem6.properties”.
   1. (VPN) You can obtain the license file from this [internal link](https://wiki.day.com/content/wiki/Dev/Downloads/CQ5Downloads.html), or use one of your previous AEM instances you’re running on your machine to get the license.properties file
 3. Run the AEM Demo Machine GUI by double-clicking in “demomachine.jar” in the extracted folder
-4. Go to “Infrastructure>All in one setup” and let it finish (Good quality Internet access required)
+4. Go to “Infrastructure>All in one setup” and let it finish
+  1. This is going to download roughly 500Mb of software, so a good quality Internet access is required
 5. (VPN) Setup the Marketing Cloud Integrations
   1. Download [build-mac.properties](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=~lebescon&title=AEM+Demo+Machine)
   2. Go to the section that says “Connecting to the Marketing Cloud”
