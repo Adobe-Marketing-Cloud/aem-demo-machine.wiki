@@ -89,5 +89,6 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
   3. aem/cq .jar: aem61.jar
   4. micro-kernel: tarmk
   5. communities: jsrp
+13. Wait for the build to complete - approximately 10 minutes.
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
