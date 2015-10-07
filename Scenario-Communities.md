@@ -57,32 +57,33 @@ If you want to prepare your existing AEM author and publish instances for AEM Co
 ## Detailed Installation Walkthrough
 Here's an example of an end to end scenario to get a Demo Machine configured for demonstrating AEM Communities with the Enablement add-on and the sample content
 
-1. Download the [AEM Demo Machine](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine), but it's better if you can clone it using Git, so that any changes or updates are kept in sync with
+1. Download the [AEM Demo Machine](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine)
+  1. It's better if you can clone it using Git, so that any changes or updates are kept in sync
 2. If you downloaded from GitHub rather than cloning, then extract the zip file
-2. Put an AEM license file under /dist/license folder and make sure it says “license-aem6.properties”.
+3. Put an AEM license file under /dist/license folder and make sure it says “license-aem6.properties”.
   1. (VPN) You can obtain the license file from this [internal link](https://wiki.day.com/content/wiki/Dev/Downloads/CQ5Downloads.html), or use one of your previous AEM instances you’re running on your machine to get the license.properties file
-3. Run the AEM Demo Machine GUI by double-clicking in “demomachine.jar” in the extracted folder
-4. Go to “Infrastructure>All in one setup” and let it finish
+4. Run the AEM Demo Machine GUI by double-clicking in “demomachine.jar” in the extracted folder
+5. Go to “Infrastructure>All in one setup” and let it finish
   1. This is going to download roughly 500Mb of software, so a good quality Internet access is required
-5. (VPN) Setup the Marketing Cloud Integrations
+6. (VPN) Setup the Marketing Cloud Integrations
   1. Download [build-mac.properties](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=~lebescon&title=AEM+Demo+Machine)
   2. Go to the section that says “Connecting to the Marketing Cloud”
   3. Get the build-mac.properties file by clicking on step 1’s link “Marketing Cloud demo properties”
   4. In the Demo Machine GUI, go to “New>Demo Properties”
   5. Click on Load in the Demo Machine GUI
   6. Browse and select the downloaded build-mac.properties file to load, once loaded you’ll see various properties checked
-6. Now perform the following, to update some additional properties:
+7. Now perform the following, to update some additional properties:
   1. set the “AdobeID.user” property to [your Adobe ID username or email address]
   2. set the “AdobeID.password” property to [your Adobe ID password]
   3. set the "demo.communities.featurepack" property to "aem61-fp2"
   4. set the "demo.communities.enablement" property to "true"
-7. Hit save on the GUI window where properties are loaded and then hit apply
-8. Download latest hotfixes, without Step 6 you can't download the hotfixes
+8. Hit save on the GUI window where properties are loaded and then hit apply
+9. Download latest hotfixes, without Step 7 you can't download the hotfixes
   1. Go to "Other > Download Latest Hotfixes (PackageShare)" in the Demo Machine GUI
-8. Download latest feature packs, without Step 6, you can’t download the packages 
+10. Download latest feature packs, without Step 7, you can’t download the packages 
   1. Go to “Add-ons > Communities>Download Packages (PackageShare)” in the Demo Machine GUI
-9. (VPN) Download AEM 6.1 instance by going to “Other>AEM & License files (VPN)>Download AEM 6.1” in the Demo Machine GUI
-10. In the Demo Machine GUI, go to New>Demo Environment
+11. (VPN) Download AEM 6.1 instance by going to “Other>AEM & License files (VPN)>Download AEM 6.1” in the Demo Machine GUI
+12. In the Demo Machine GUI, go to New > Demo Environment
   1. demo config: Demo (Communities)
   2. topology: Author and Publish
   3. aem/cq .jar: aem61.jar
