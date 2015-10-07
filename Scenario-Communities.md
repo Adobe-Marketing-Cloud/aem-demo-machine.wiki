@@ -90,5 +90,6 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
   4. micro-kernel: tarmk
   5. communities: jsrp
 13. Wait for the build to complete - approximately 10 minutes.
+14. Check the main [Communities demo site](http://localhost:4503/content/sites/communities/en/forum.html) on the Publish instance.
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
