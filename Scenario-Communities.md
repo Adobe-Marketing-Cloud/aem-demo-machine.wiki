@@ -61,7 +61,7 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
   1. It's better if you can clone it using Git, so that any changes or updates are kept in sync
 2. If you downloaded from GitHub rather than cloning, then extract the zip file
 3. Put an AEM license file under /dist/license folder and make sure it says “license-aem6.properties”.
-  1. (VPN) You can obtain the license file from this [internal link](https://wiki.day.com/content/wiki/Dev/Downloads/CQ5Downloads.html), or use one of your previous AEM instances you’re running on your machine to get the license.properties file
+  1. (VPN) You can obtain the license file from this [internal link](https://wiki.day.com/content/wiki/Dev/Downloads/CQ5Downloads.html), or use one of your previous AEM instances you’re running on your machine to get the license file
 4. Run the AEM Demo Machine GUI by double-clicking in “demomachine.jar” in the extracted folder
 5. Go to “Infrastructure>All in one setup” and let it finish
   1. This is going to download roughly 500Mb of software, so a good quality Internet access is required
