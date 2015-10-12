@@ -20,4 +20,4 @@ demo.store|crx3|This property determines the Micro Kernel to be used for AEM6.x 
 demo.srp|JSRP|This property determines where to store the User Generated Content. There are 3 supported values: JSRP for JCR storage, MSRP for MongoDB storage and indexing in SOLR, ASRP for cloud based storage (SaaS) - aka the AEM Communities Extension
 demo.emailserver|false|This property determines whether to automatically start the James SMTP/POP email server with your demo machine	 
 demo.communities.enablement|false|This property determines whether the "enablement" features should be fully enabled, which requires the underlying infrastructure to be in place first (MySQL specifically)	install	Requires MySQL to be setup (see infrastructure and download_scorm targets)
-
+demo.admin.*|none|This property allows to configure the first name, last name, short bio, password and profile for the admin user when you build a new environment
