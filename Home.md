@@ -27,6 +27,8 @@ The AEM Demo Machine can be experienced from a Graphical User Interface or via C
 2. Put a valid AEM license file named license-aem6.properties in the /dist/license folder
 3. Download or put a valid AEM .jar file in the /dist/bin folder
 4. Configure your personal [properties](Properties), including the [integrations](Integrations) credentials and your Adobe ID user and password (for PackageShare downloads)
+  1. AdobeID.user and AdobeID.password properties
+  2. demo.admin.* for your first name, last name, short bio and profile picture
 5. Use the "New / Demo Environment" menu option to create your first demo
 
 [See a detailed walkthrough for AEM Communities](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/wiki/Scenario-Communities#detailed-installation-walkthrough)
