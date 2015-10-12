@@ -1,4 +1,9 @@
 The demo machine includes ways for downloading and installing FFMPEG on MacOS (ant download_ffmpeg then ant install_ffmpeg), but there are other ways:
+
+## Demo Machine
+
+Just don't forget to add the /ffmpeg folder to your local PATH variable (e.g. in ~/.bash_profile on MacOS or in the system environment variables on Windows)
+
 ## OSX
 brew install ffmpeg (assuming you have installed brew) 
 
