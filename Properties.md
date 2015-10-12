@@ -1,14 +1,15 @@
-The AEM Demo Machine is delivered as an ANT project.
+The AEM Demo Machine is delivered as an ANT project. As with all ANT scripts, there's a set of default properties delivered within the build.properties file.
 
-As with all ANT scripts, there's a set of default properties delivered within the build.properties file.
-
-These default properties can be overridden at runtime or persisted in a /conf/build-personal.properties file.
+These default properties can be overridden at runtime, or persisted in a personal configuration file (/conf/build-personal.properties).
 
 When using the Graphical User Interface, navigate to New > Demo Options to view and to override the default properties.
+- The "Save" option persists your personal overrides into the /conf/build-personal.properties file
+- The "Load" option allows to load up a set of properties as your personal overrides (e.g. for [integrations](Integrations)
+- The "Apply" option allows to set the overrides in memory only, without persisting them permanently
 
-When using the Command Line Interface, using the standard -D Java argument to set the properties. Please refer to the [examples](Command Line Samples).
+When using ANT via the Command Line Interface (CLI), the standard -D Java argument allows to set the properties at runtime. Please refer to the [examples](Command Line Samples).
 
-While there's plenty of properties, the following ones are the most important:
+There's plenty of properties, the following ones are the most important. Some properties come with a .help property to describe what they intend to provide. These descriptions can be found in the last column of the Demo Properties screen in the GUI.
 
 Property|Default Value|Description
 --------|-------------|-----------
