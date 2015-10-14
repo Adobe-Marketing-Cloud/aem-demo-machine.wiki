@@ -94,3 +94,13 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 14. Check the main [Communities demo site](http://localhost:4503/content/sites/communities/en/forum.html) on the Publish instance.
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
+
+## Demo Users
+
+The main demo users and credentials are:
+- On Publish:
+  - aaron.mcdonald@mailinator.com (community moderator)
+  - weston.mccall@dodgit.com (community member)
+- On Author:
+  - rebekah.larsen@trashymail.com (community administrator)
+  - jason.werner@dodgit.com (enablement manager)
