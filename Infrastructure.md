@@ -16,7 +16,7 @@ The MySQL server can be started/stopped from the Demo Machine GUI (Infrastructur
 
 On Windows/Unix, you need to setup MySQL separately, then update the demo.mysql.external=true property, making sure all the demo.mysql.* properties are correct (port, credentials)
 
-Check here for additional MySQL requirements
+See [here](https://docs.adobe.com/docs/en/aem/6-1/administer/communities/enablement/mysql.html) for the official AEM documentation on setting up MySQL for AEM Communities, especially regarding character set configuration.
 
 ## Apache SOLR (MacOS, Unix, Windows)
  
