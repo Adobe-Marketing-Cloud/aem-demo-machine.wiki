@@ -10,11 +10,11 @@ In order to demonstrate the latest features, proceed as follows:
 
 ## Demonstrating MSRP
 In order to demonstrate the local Mongo storage option (MSRP), proceed as follows:
-- From the Demo Machine GUI, install the required infrastructure (MongoDB and SOLR)
+- From the Demo Machine GUI, install the required (infrastructure)[Infrastructure]: MongoDB and SOLR
 - Run the Demo (Communities) scenario selecting TarMK / MSRP / Publish
 
 ### MySQL
-If you already are using MySQL, you can point at an existing instance:
+If you already are using MySQL, you can also point at an existing instance:
 - From the Demo Machine GUI, set the "demo.mysql.external" to "true" and verify the credentials
 
 ### MongoDB
@@ -66,6 +66,7 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 5. Go to “Infrastructure > All in one setup” and let it finish
   1. This is going to download roughly 500Mb of software, so a good quality Internet access is required
   2. Add the path to FFMPEG binaries {demomachinehome}/ffmpeg to your system PATH variable
+  3. (Special instructions)[Infrastructure] apply on Windows and Unix for MySQL
 6. (VPN) Setup the Marketing Cloud Integrations
   1. Download [build-mac.properties](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=~lebescon&title=AEM+Demo+Machine)
   2. Go to the section that says “Connecting to the Marketing Cloud”
