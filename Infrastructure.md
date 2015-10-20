@@ -13,7 +13,7 @@ Your can configure your preferred email client (e.g. Mac Mail) for these inboxes
 
 The email server can be started/stopped from the Demo Machine GUI (Infrastructure menu) and via the ANT start_james and stop_james targets. The james_config target lists the registered users and domains.
 
-## FFMPEG
+## FFMPEG (MacOS)
 
 The demo machine includes ways for downloading and installing FFMPEG on MacOS (with the ant download_ffmpeg then ant install_ffmpeg targets). This allows for video thumbnails and renditions to be generated, this is used by AEM Assets and AEM Communities.
 
@@ -21,12 +21,12 @@ Once installed, don't forget to add the /ffmpeg folder to your local PATH variab
 
 On Windows/Unix, you have to install FFMPEG separately.
 
-### OSX
+### FFMPEG on OSX
 
 On MacOS, you can also do:
 brew install ffmpeg (assuming you have installed brew) 
 
-### Unix/CentOS
+### FFMPEG on Unix/CentOS
 
 On Unix, you can also 
 rpm --import
@@ -35,7 +35,7 @@ modify /etc/yum.repos.d/atrpms.repo as per
 http://tecadmin.net/install-ffmpeg-on-linux/
 yum install ffmpeg
 
-### Unix/RHEL
+### FFMPEG on Unix/RHEL
 sudo su
 cd /usr/local/bin
 wget http://ffmpeg.gusari.org/static/64bit/ffmpeg.static.64bit.latest.tar.gz
