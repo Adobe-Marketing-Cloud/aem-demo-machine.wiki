@@ -1,7 +1,7 @@
 
 ## Apache James SMTP/POP (MacOS, Unix, Windows)
  
-The Demo Machine includes a local SMTP/POP/IMAP server, Apache James v3. This allows for demos requiring the use of email (inbound and outbound) with local server and demo users. 
+The Demo Machine includes ways to setup a local SMTP/POP/IMAP server, Apache James v3. This allows for demos requiring the use of email (inbound and outbound) with local server and demo users. 
 
 The email server is setup with inboxes for the users defined in the demo.emailserver.users.* properties and the domains defined in the demo.emailserver.domains.* properties.
 
@@ -15,11 +15,13 @@ The email server can be started/stopped from the Demo Machine GUI (Infrastructur
 
 ## FFMPEG (MacOS)
 
-The demo machine includes ways for downloading and installing FFMPEG on MacOS (with the ant download_ffmpeg then ant install_ffmpeg targets). This allows for video thumbnails and renditions to be generated, this is used by AEM Assets and AEM Communities.
+The demo machine includes ways for to setup a local FMPEG install on MacOS. This allows for video thumbnails and renditions to be generated, this is used by AEM Assets and AEM Communities.
 
 Once installed, don't forget to add the /ffmpeg folder to your local PATH variable (e.g. in ~/.bash_profile on MacOS or in the system environment variables on Windows)
 
 On Windows/Unix, you have to install FFMPEG separately.
+
+FFMPEG can be downloaded/installed from the Demo Machine GUI (Infrastructure menu) and via the ANT download_ffmpeg and install_ffmpeg targets.
 
 ### FFMPEG on OSX
 
