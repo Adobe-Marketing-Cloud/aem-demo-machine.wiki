@@ -50,20 +50,19 @@ FFMPEG can be downloaded/installed from the Demo Machine [GUI](User Interface) (
 ### FFMPEG on OSX
 
 On MacOS, you can also do:
-brew install ffmpeg (assuming you have installed brew) 
+- brew install ffmpeg (assuming you have installed brew) 
 
 ### FFMPEG on Unix/CentOS
 
-On Unix, you can also 
-rpm --import
-http://packages.atrpms.net/RPM-GPG-KEY.atrpms
-modify /etc/yum.repos.d/atrpms.repo as per
-http://tecadmin.net/install-ffmpeg-on-linux/
-yum install ffmpeg
+On CentOS, you can also do the following:
+- rpm --import http://packages.atrpms.net/RPM-GPG-KEY.atrpms
+- modify /etc/yum.repos.d/atrpms.repo as per http://tecadmin.net/install-ffmpeg-on-linux/
+- yum install ffmpeg
 
 ### FFMPEG on Unix/RHEL
-sudo su
-cd /usr/local/bin
-wget http://ffmpeg.gusari.org/static/64bit/ffmpeg.static.64bit.latest.tar.gz
-tar -xzf ffmpeg.static.64bit.latest.tar.gz
-rm ffmpeg.static.64bit.latest.tar.gz
+On RedHat you can also do the following:
+- sudo su
+- cd /usr/local/bin
+- wget http://ffmpeg.gusari.org/static/64bit/ffmpeg.static.64bit.latest.tar.gz
+- tar -xzf ffmpeg.static.64bit.latest.tar.gz
+- rm ffmpeg.static.64bit.latest.tar.gz
