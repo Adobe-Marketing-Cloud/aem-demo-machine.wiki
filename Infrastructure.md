@@ -2,7 +2,7 @@
  
 The Demo Machine includes ways to setup a local MongoDB server on MacOS. This allows for demos requiring the use of AEM Communities with the "MSRP" persistence option and AEM/MongoMK configurations in general. 
 
-The MongoDB server can be started/stopped from the Demo Machine GUI (Infrastructure menu) and via the ANT start_mongo and stop_mongo targets. The download_mongo and intall_mongo targets take care of download and installation on MacOS.
+The MongoDB server can be started/stopped from the Demo Machine [GUI](User Interface) (Infrastructure menu) and via the ANT start_mongo and stop_mongo targets. The download_mongo and intall_mongo targets take care of download and installation on MacOS.
 
 On Windows/Unix, you need to setup MongoDB separately, then update the demo.mongo.external=true property, making sure all the demo.mongo.* properties are correct (port, credentials, path to binary)
 
@@ -12,7 +12,7 @@ See [here](https://docs.adobe.com/docs/en/aem/6-1/administer/communities/srp/msr
  
 The Demo Machine includes ways to setup a local MySQL server on MacOS. This allows for demos requiring the use of AEM Communities with the "Enablement" add-on option (demo.communities.enablement=true) and AEM/RDBMK configurations in general. 
 
-The MySQL server can be started/stopped from the Demo Machine GUI (Infrastructure menu) and via the ANT start_mysql and stop_mysql targets. The download_mysql and intall_mysql targets take care of download and installation on MacOS.
+The MySQL server can be started/stopped from the Demo Machine [GUI](User Interface) (Infrastructure menu) and via the ANT start_mysql and stop_mysql targets. The download_mysql and intall_mysql targets take care of download and installation on MacOS.
 
 On Windows/Unix, you need to setup MySQL separately, then update the demo.mysql.external=true property, making sure all the demo.mysql.* properties are correct (port, credentials)
 
@@ -22,7 +22,7 @@ See [here](https://docs.adobe.com/docs/en/aem/6-1/administer/communities/enablem
  
 The Demo Machine includes ways to setup a local Apache SOLR server. This allows for demos requiring the use of AEM Communities with the "MSRP" persistence option and AEM/SOLR integrations in general. 
 
-The SOLR server can be started/stopped from the Demo Machine GUI (Infrastructure menu) and via the ANT start_solr and stop_solr targets. The download_solr and intall_solr targets take care of download and installation on all platforms.
+The SOLR server can be started/stopped from the Demo Machine [GUI](User Interface) (Infrastructure menu) and via the ANT start_solr and stop_solr targets. The download_solr and intall_solr targets take care of download and installation on all platforms.
 ## Apache James SMTP/POP (MacOS, Unix, Windows)
  
 The Demo Machine includes ways to setup a local SMTP/POP/IMAP server, Apache James v3. This allows for demos requiring the use of email (inbound and outbound) with local server and demo users. 
@@ -35,7 +35,7 @@ Your can configure your preferred email client (e.g. Mac Mail) for these inboxes
 - password is "password", driven by demo.emailserver.password property
 - user name is the email address
 
-The email server can be started/stopped from the Demo Machine GUI (Infrastructure menu) and via the ANT start_james and stop_james targets. The james_config target lists the registered users and domains.
+The email server can be started/stopped from the Demo Machine [GUI](User Interface) (Infrastructure menu) and via the ANT start_james and stop_james targets. The james_config target lists the registered users and domains.
 
 ## FFMPEG (MacOS)
 
@@ -45,7 +45,7 @@ Once installed, don't forget to add the /ffmpeg folder to your local PATH variab
 
 On Windows/Unix, you have to install FFMPEG separately.
 
-FFMPEG can be downloaded/installed from the Demo Machine GUI (Infrastructure menu) and via the ANT download_ffmpeg and install_ffmpeg targets.
+FFMPEG can be downloaded/installed from the Demo Machine [GUI](User Interface) (Infrastructure menu) and via the ANT download_ffmpeg and install_ffmpeg targets.
 
 ### FFMPEG on OSX
 
