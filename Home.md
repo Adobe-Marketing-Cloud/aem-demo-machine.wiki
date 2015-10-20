@@ -1,7 +1,7 @@
 Welcome to the AEM Demo Machine wiki!
 
 # Summary
-The AEM Demo Machine consists of a [graphical user interface](User Interface), scripts and packages to install, to manage and to run demos for AEM [Sites](Scenario Sites), [Assets](Scenario Assets), [Communities](Scenario Communities), [Apps](Scenario Apps) and [Forms](Scenario Forms), which in most situations require more setup than starting a QuickStart instance.
+The AEM Demo Machine consists of a [graphical user interface](User Interface), scripts and packages to install, to manage and to run demos for AEM [Sites](Scenario Sites), [Assets](Scenario Assets), [Communities](Scenario Communities), [Apps](Scenario Apps) and [Forms](Scenario Forms), which in most situations require more setup than starting a QuickStart instance, and sometimes additional [infrastructure](Infrastructure) such as MongoDB, SOLR, MySQL, FFMPEG or email servers.
 
 Built on ANT technology, the AEM Demo Machine accepts a number of [properties](Properties) and [targets](Command Line).
 
