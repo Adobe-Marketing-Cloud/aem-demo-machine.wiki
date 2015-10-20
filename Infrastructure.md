@@ -6,6 +6,8 @@ The MongoDB server can be started/stopped from the Demo Machine GUI (Infrastruct
 
 On Windows/Unix, you need to setup MongoDB separately, then update the demo.mongo.external=true property, making sure all the demo.mongo.* properties are correct (port, credentials, path to binary)
 
+See [here](https://docs.adobe.com/docs/en/aem/6-1/administer/communities/srp/msrp/demo-mongo.html) for the official AEM documentation on setting up MongoDB for AEM Communities.
+
 ## MySQL (MacOS)
  
 The Demo Machine includes ways to setup a local MySQL server on MacOS. This allows for demos requiring the use of AEM Communities with the "Enablement" add-on option (demo.communities.enablement=true) and AEM/RDBMK configurations in general. 
