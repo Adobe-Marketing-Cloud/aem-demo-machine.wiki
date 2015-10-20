@@ -26,7 +26,7 @@ On Windows/Unix, you have to install FFMPEG separately.
 On MacOS, you can also do:
 brew install ffmpeg (assuming you have installed brew) 
 
-## Unix/CentOS
+### Unix/CentOS
 
 On Unix, you can also 
 rpm --import
@@ -35,7 +35,7 @@ modify /etc/yum.repos.d/atrpms.repo as per
 http://tecadmin.net/install-ffmpeg-on-linux/
 yum install ffmpeg
 
-## Unix/RHEL
+### Unix/RHEL
 sudo su
 cd /usr/local/bin
 wget http://ffmpeg.gusari.org/static/64bit/ffmpeg.static.64bit.latest.tar.gz
