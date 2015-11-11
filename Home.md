@@ -9,7 +9,7 @@ The AEM Demo Machine was tested successfully with CQ 5.5, CQ 5.6.1, AEM 6.0, AEM
 
 #Introduction
 Click here to view an introduction video to the AEM Demo Machine (13 minutes)
-[![Introduction Video](https://youtu.be/zEE_zkR9fVQ)](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/demomachine.png)
+[![Introduction Video](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/demomachine.png)](https://youtu.be/zEE_zkR9fVQ)
 
 Dashboard:
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/gui-main.png)
