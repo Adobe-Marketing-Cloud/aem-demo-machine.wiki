@@ -8,7 +8,8 @@ Built using Apache ANT, the AEM Demo Machine accepts a number of [properties](Pr
 The AEM Demo Machine was tested successfully with CQ 5.5, CQ 5.6.1, AEM 6.0, AEM 6.1 and current AEM 6.2 snapshots, on Windows, MacOS and Linux.
 
 #Introduction
-![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/demomachine.png)
+Click here to view an introduction video to the AEM Demo Machine (13 minutes)
+![https://youtu.be/zEE_zkR9fVQ](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/demomachine.png)
 
 Dashboard:
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/gui-main.png)
