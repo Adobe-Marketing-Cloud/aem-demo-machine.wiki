@@ -43,7 +43,7 @@ The AEM Demo Machine can be experienced from a Graphical User Interface or via C
 ## Prerequisites
 
 * MacOS or Windows7/8 or Linux
-  * On Windows, please install [Cygwin](http://www.cygwin.com), making sure to include the "curl" package
+  * On Windows, please install [Cygwin](http://www.cygwin.com), making sure to include the "curl" package and the Cygwin /bin folder into your PATH environment variable
   * On Windows, the cygwin bin folder must be added to your environmental variables PATH. [Instructions](http://superuser.com/questions/27668/how-can-i-add-cygwin-bin-to-the-search-path-in-windows-xp)
 * Java7 or Java8
   * Open a terminal, make sure that "java -version" returns Java version 7 or later
