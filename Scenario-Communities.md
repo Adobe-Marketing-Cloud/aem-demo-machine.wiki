@@ -4,8 +4,8 @@ By selecting the "Demo (Communities)" scenario when building a new Demo configur
 In order to demonstrate the latest features, proceed as follows:
 - From the Demo Machine GUI, install the required [infrastructure](Infrastructure) (MySQL and FFMEG)
 - From the Demo Machine GUI, download the latest Feature Packs
-- From the Demo Machine GUI, if using 6.1, set the "demo.communities.featurepack" property to "aem61-fp2"
-- From the Demo Machine GUI, set the "demo.communities.enablement" property to "true"
+- From the Demo Machine GUI, if using 6.1, set the "demo.communities.featurepack" property to "aem61-fp3" (or the latest FP available)
+- From the Demo Machine GUI, set the "demo.communities.enablement" property to "true" if needed
 - Run the Demo (Communities) scenario selecting TarMK / JSRP / Publish
 
 ## Demonstrating MSRP
