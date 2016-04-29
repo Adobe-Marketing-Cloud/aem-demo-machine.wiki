@@ -3,7 +3,9 @@ The AEM Demo Machine makes it easy to download and to install all elements of th
 
 In order to get We.Retail installed automatically:
 
-1. Download the We.Retail bundle from the menu (Add-ons / We.Retail / Download Demo Add-on), or via the download_weretail target
+1. Download the We.Retail bundle
+  1. From the menu (Add-ons / We.Retail / Download Demo Add-on),
+  2. Or via the download_weretail ANT target
 2. Install a new demo environment
 
 The following properties control:
