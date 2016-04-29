@@ -36,7 +36,7 @@ Adds the Enablement features
 
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61fp1.png)
 
-### AEM 6.1 + FP2 and FP3
+### AEM 6.1 + FP2 and later
 
 Adds the Catalog, Blog features and Analytics
 
