@@ -1,5 +1,6 @@
 Release Date|Type|Description
 ------------|----|-----------
+April 16, 2016|Major release| AEM 6.2 support
 October 1, 2015|Major release| Accommodates AEM Communities 6.1 FP2 and AEM Apps 6.1 FP2 - various other fixes
 September 11, 2015| Major release|New GUI for the Demo Machine and availability via GitHub.com
 August 4, 2015|Major release|Support for AEM Commerce demos (ElasticPath), AEM/Livefyre integration, and prepare the future for AEM 6.2 demos
