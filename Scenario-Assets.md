@@ -3,7 +3,7 @@ By selecting the "Demo (Assets)" scenario when building a new Demo configuration
 The following properties are of specific interest:
 
 Property|Default Value|Description
-==================================
+--------|-------------|-----------
 demo.dynamicmedia|false|when set to true automatically starts the image server upon startup
 demo.assets.homepage|true|when set to true uses the Assets personalized home page for all users
 demo.assets.insights.install|false|when set to true configures the Assets Insights feature
