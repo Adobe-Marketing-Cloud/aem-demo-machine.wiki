@@ -8,6 +8,6 @@ demo.dynamicmedia|false|when set to true automatically starts the image server u
 demo.assets.homepage|true|when set to true uses the Assets personalized home page for all users
 demo.assets.insights.install|false|when set to true configures the Assets Insights feature
 demo.ffmpeg.transcoding|false|when set to true enables transcoding of videos via FFMPEG (CPU intensive), otherwise the transcoding workflow step is deleted
-AdobeScene7.install|false|when set to true configures the Dynamic Media cloud service
+AdobeScene7.install|false|when set to true configures the [Dynamic Media](Integrations) cloud service
 AdobeScene7.registrationID|replaceWithYourOwnValue|registration ID for the Dynamic Media cloud service
 AdobeScene7.videoService|replaceWithYourOwnValue|videoService URL for the Dynamic Media cloud service
