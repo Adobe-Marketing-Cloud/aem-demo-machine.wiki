@@ -20,11 +20,6 @@ In order to demonstrate the AEM Communities features, it is recommended to proce
   - Set the "demo.communities.featurepack" property to the desired Feature Pack, e.g. "aem61-fp4" or "aem62-fp1" as per the files downloaded under /dist/communities/featurepacks
 - Set the "demo.communities.enablement" property to "true" if needed
 
-## Demonstrating MSRP
-In order to demonstrate the local Mongo storage option (MSRP), proceed as follows:
-- From the Demo Machine GUI, install the required (infrastructure)[Infrastructure]: MongoDB and SOLR
-- Run the Demo (Communities) scenario selecting TarMK / MSRP / Publish
-
 ### MySQL
 If you already are using MySQL, you can also point at an existing instance:
 - From the Demo Machine GUI, set the "demo.mysql.external" to "true" and verify the credentials
@@ -36,35 +31,27 @@ If you are already using MongoDB, you can point at an existing instance:
 ## Demonstration Sites
 When running the Demo (Communities) scenario, a "Geometrixx Communities" site gets created and populated with content. The features depend on the version of AEM and associated Feature Packs
 
-### AEM 6.1 GA
+### Reference Demo Site
 
 Primary forum, activity feeds and file sharing
 
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61.png)
 
-### AEM 6.1 + FP1
-
-Adds the Enablement features
+Enablement features
 
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61fp1.png)
 
-### AEM 6.1 + FP2 and later
-
-Adds the Catalog, Blog features and Analytics
+Calendar, blog and analytics
 
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-aem61fp2.png)
 
 ### Enablement Demo Site
 
-You can also download an another "Enablement centric" demo site. In the Demo Machine GUI, select Add-on/Communities/Download Enablement Demo Site (very large file, 4.5GB as it contains all the AEM 6.1 enablement videos!). Then from the Demo Machine GUI, set the "demo.communities.samples.enablement" property to "true" to see this site and the associated content created when building a new demo configuration.
-
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-enablement.png)
 
-## Configuring existing AEM instances
-If you want to prepare your existing AEM author and publish instances for AEM Communities demo, without having the AEM instances setup by the demo machine:
-- From the Demo Machine GUI, set the "demo.external" to "true"
-- From the Demo Machine GUI, set the "demo.communities.upload" to "true"
-- From the Demo Machine GUI, run the "Add-on / Communities / Install add-on" command
+### Scoring Demo Site
+
+### We.Retail Demo Site
 
 ## Detailed Installation Walkthrough
 Here's an example of an end to end scenario to get a Demo Machine configured for demonstrating AEM Communities with the Enablement add-on and the sample content
@@ -108,7 +95,7 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
 
-## Demo Users
+## Primary Demo Users
 
 The main demo users and credentials are:
 - On Publish:
@@ -117,3 +104,9 @@ The main demo users and credentials are:
 - On Author:
   - rebekah.larsen@trashymail.com (community administrator)
   - jason.werner@dodgit.com (enablement manager)
+
+## Configuring existing AEM instances
+If you want to prepare your existing AEM author and publish instances for AEM Communities demo, without having the AEM instances setup by the demo machine:
+- From the Demo Machine GUI, set the "demo.external" to "true"
+- From the Demo Machine GUI, set the "demo.communities.upload" to "true"
+- From the Demo Machine GUI, run the "Add-on / Communities / Install add-on" command
