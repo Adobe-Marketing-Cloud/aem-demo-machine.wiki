@@ -7,17 +7,17 @@ Property|Default Value|Description|Package
 .samples.communities|true|The generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/reference)
 .samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM setup|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/enablement)
 .samples.scoring|false|The reference Demo site for AEM Communities "Gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/scoring)
-.samples.weretail|false|The generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)|[Link](http://)
+.samples.weretail|false|The generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-sample-we-retail/releases)
 
 Note: If not using the AEM Demo Machine "Communities" scenario, you can also manually upload the respective packages are a regular AEM package, then double-click on the Home page under /content/sites to go through a setup wizard.
 
 ## Recommended Setup
-In order to demonstrate the latest features, proceed as follows:
+In order to demonstrate the AEM Communities features, it is recommended to proceed as follows:
 - Install the required [infrastructure](Infrastructure)
   - MongoDB and SOLR for MSRP (Common Store)
   - MySQL and FFMEG for the Enablement features
 - Download the latest Feature Packs from the GUI
-  - Set the "demo.communities.featurepack" property to the desired FP, e.g. "aem61-fp4" or "aem62-fp1"
+  - Set the "demo.communities.featurepack" property to the desired Feature Pack, e.g. "aem61-fp4" or "aem62-fp1" as per the files downloaded under /dist/communities/featurepacks
 - Set the "demo.communities.enablement" property to "true" if needed
 
 ## Demonstrating MSRP
