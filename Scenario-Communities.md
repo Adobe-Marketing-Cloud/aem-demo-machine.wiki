@@ -4,9 +4,9 @@ Four demo sites can be configured according to the following demo.communities.* 
 
 Property|Default Value|Description|Package
 --------|-------------|-----------|-------
-.samples.communities|true|The generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond|[Link](http://)
-.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM setup|[Link](http://)
-.samples.scoring|false|The reference Demo site for AEM Communities "Gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced)|[Link](http://)
+.samples.communities|true|The generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/reference)
+.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM setup|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/enablement)
+.samples.scoring|false|The reference Demo site for AEM Communities "Gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/scoring)
 .samples.weretail|false|The generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)|[Link](http://)
 
 Note: If not using the AEM Demo Machine "Communities" scenario, you can also manually upload the respective packages are a regular AEM package, then double-click on the Home page under /content/sites to go through a setup wizard.
