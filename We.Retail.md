@@ -12,3 +12,7 @@ The following properties control:
 
 * demo.weretail.install : Controls whether to install We.Retail when building a new demo environment
 * demo.communities.samples.weretail=false : Controls whether to automatically create the Community site for We.retail when building a new demo environment.
+
+## Home Page
+
+https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/wiki/Scenario-Communities
