@@ -20,6 +20,8 @@ In order to demonstrate the AEM Communities features, it is recommended to proce
   - Set the "demo.communities.featurepack" property to the desired Feature Pack, e.g. "aem61-fp4" or "aem62-fp1" as per the files downloaded under /dist/communities/featurepacks
 - Set the "demo.communities.enablement" property to "true" if needed
 
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/gui-download-communities-fp.png)
+
 ### MySQL
 If you already are using MySQL, you can also point at an existing instance:
 - From the Demo Machine GUI, set the "demo.mysql.external" to "true" and verify the credentials
@@ -50,7 +52,11 @@ Calendar, blog and analytics
 
 ### Scoring Demo Site
 
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-scoring.png)
+
 ### We.Retail Demo Site
+
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-weretail.png)
 
 ## Detailed Installation Walkthrough
 Here's an example of an end to end scenario to get a Demo Machine configured for demonstrating AEM Communities with the Enablement add-on and the sample content
