@@ -9,7 +9,9 @@ Property|Default Value|Description
 
 ## Recommended setup
 In order to demonstrate the latest features, proceed as follows:
-- From the Demo Machine GUI, install the required [infrastructure](Infrastructure) (MySQL and FFMEG)
+- Install the required [infrastructure](Infrastructure)
+  - MongoDB and SOLR for MSRP (Common Store)
+  - MySQL and FFMEG for the Enablement features
 - From the Demo Machine GUI, download the latest Feature Packs
 - From the Demo Machine GUI, if using 6.1, set the "demo.communities.featurepack" property to "aem61-fp3" (or the latest FP available)
 - From the Demo Machine GUI, set the "demo.communities.enablement" property to "true" if needed
