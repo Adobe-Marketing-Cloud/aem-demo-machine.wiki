@@ -59,7 +59,7 @@ Calendar, blog and analytics
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-weretail.png)
 
 ## Detailed Installation Walkthrough
-Here's an example of an end to end scenario to get a Demo Machine configured for demonstrating AEM Communities with the Enablement add-on and the sample content
+Here's an example of an end to end scenario to get a Demo Machine configured for demonstrating AEM Communities with the sample demo sites:
 
 1. Download the [AEM Demo Machine](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine)
   1. It's better if you can clone it using Git, so that any changes or updates are kept in sync
@@ -81,21 +81,21 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 7. Now perform the following, to update some additional properties:
   1. set the “AdobeID.user” property to [your Adobe ID username or email address]
   2. set the “AdobeID.password” property to [your Adobe ID password]
-  3. set the "demo.communities.featurepack" property to "aem61-fp3" (without the double-quotes!)
+  3. set the "demo.communities.featurepack" property to the desired feature pack, e.g. "aem61-fp3" (without the double-quotes!) or "aem61-fp4" or "aem62-fp1"
   4. set the "demo.communities.enablement" property to "true" (without the double-quotes!)
 8. Hit save on the GUI window where properties are loaded and then hit apply
 9. Download latest hotfixes, without Step 7 you can't download the hotfixes
   1. Go to "Other > Download Latest Hotfixes (PackageShare)" in the Demo Machine GUI
 10. Download latest feature packs, without Step 7, you can’t download the packages 
   1. Go to “Add-ons > Communities>Download Packages (PackageShare)” in the Demo Machine GUI
-11. (VPN) Download AEM 6.1 instance by going to “Other>AEM & License files (VPN)>Download AEM 6.1” in the Demo Machine GUI
+11. (VPN) Download AEM jar file by going to “Other>AEM & License files (VPN)>Download AEM 6.x” in the Demo Machine GUI (6.1, 6.2...)
 12. In the Demo Machine GUI, go to New > Demo Environment
   1. demo config: Demo (Communities)
   2. topology: Author and Publish
-  3. aem/cq .jar: aem61.jar
+  3. aem/cq .jar: aem61.jar or aem62.jar
   4. micro-kernel: tarmk
-  5. communities: jsrp
-13. Wait for the build to complete - approximately 10 minutes.
+  5. communities: MSRP if possible, or JSRP if not
+13. Wait for the build to complete - approximately 20 minutes.
 14. Check the main [Communities demo site](http://localhost:4503/content/sites/communities/en/forum.html) on the Publish instance.
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
