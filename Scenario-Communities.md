@@ -7,15 +7,14 @@ Property|Default Value|Description
 .samples.scoring|false|The reference Demo site for AEM Communities "Gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced)
 .samples.weretail|false|The generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)
 
-## Recommended setup
+## Recommended Setup
 In order to demonstrate the latest features, proceed as follows:
 - Install the required [infrastructure](Infrastructure)
   - MongoDB and SOLR for MSRP (Common Store)
   - MySQL and FFMEG for the Enablement features
-- From the Demo Machine GUI, download the latest Feature Packs
-- From the Demo Machine GUI, if using 6.1, set the "demo.communities.featurepack" property to "aem61-fp3" (or the latest FP available)
-- From the Demo Machine GUI, set the "demo.communities.enablement" property to "true" if needed
-- Run the Demo (Communities) scenario selecting TarMK / JSRP / Publish
+- Download the latest Feature Packs from the GUI
+  - Set the "demo.communities.featurepack" property to the desired FP, e.g. "aem61-fp4" or "aem62-fp1"
+- Set the "demo.communities.enablement" property to "true" if needed
 
 ## Demonstrating MSRP
 In order to demonstrate the local Mongo storage option (MSRP), proceed as follows:
