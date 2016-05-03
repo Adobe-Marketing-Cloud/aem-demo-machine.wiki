@@ -15,4 +15,8 @@ The following properties control:
 
 ## Home Page
 
-https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/wiki/Scenario-Communities
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/weretail-home.png)
+
+## Communities
+
+![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/communities-weretail.png)
