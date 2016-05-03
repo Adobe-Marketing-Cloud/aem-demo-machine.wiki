@@ -1,4 +1,5 @@
 By selecting the "Demo (Communities)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Communities demo, with sample sites and content.
+
 Four demo sites can be configured according to the following demo.communities.* [Properties](Properties):
 
 Property|Default Value|Description
