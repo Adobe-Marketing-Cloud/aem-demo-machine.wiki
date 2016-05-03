@@ -2,10 +2,10 @@ By selecting the "Demo (Communities)" scenario when building a new Demo configur
 
 Property|Default Value|Description
 --------|-------------|-----------
-demo.communities.samples.communities|true|The generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond.
-demo.communities.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM setup.
-demo.communities.samples.scoring|false|The reference Demo site for AEM Communities "Gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced)
-demo.communities.samples.weretail=false|The generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)
+.samples.communities|true|The generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond.
+.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM setup.
+.samples.scoring|false|The reference Demo site for AEM Communities "Gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced)
+.samples.weretail=false|The generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)
 
 ## Recommended setup
 In order to demonstrate the latest features, proceed as follows:
