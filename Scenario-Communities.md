@@ -1,4 +1,8 @@
-By selecting the "Demo (Communities)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Communities demo, with sample sites and content.
+By selecting the "Demo (Communities)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Communities demo, with sample sites and content. Four demo sites can be configured according to the following [Properties](Properties):
+- Reference Site
+- Enablement Site
+- Scoring Site
+- We.Retail Site
 
 ## Recommended setup
 In order to demonstrate the latest features, proceed as follows:
