@@ -29,7 +29,6 @@ If you are already using MongoDB, you can point at an existing instance:
 - From the Demo Machine GUI, set the "demo.mongo.external" to "true" and verify the credentials
 
 ## Demonstration Sites
-When running the Demo (Communities) scenario, a "Geometrixx Communities" site gets created and populated with content. The features depend on the version of AEM and associated Feature Packs
 
 ### Reference Demo Site
 
