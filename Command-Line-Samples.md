@@ -21,3 +21,7 @@ AEM demo environment named "communities", with 2 instances author and publish sh
     ant demo_communities
 
 AEM author and publish instance preloaded for AEM Communities demos. For Communities for Enablement, the following property needs to be set in build.properties demo.communities.enablement=true (default is false)
+
+    ant create
+
+AEM demo environment with the addons loaded up as per the demo.addons.* properties
