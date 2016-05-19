@@ -1,4 +1,4 @@
-By selecting the "Demo (Assets)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Assets demo, with sample sites and content (as you long as you previously downloaded the "Assets demo add-on" also).
+By selecting the "Assets" add-on when building a new Demo configuration, your environment will be setup for fully fledged Assets demo, with sample sites and content (as you long as you previously downloaded the "Assets demo add-on" also).
 
 The following properties are of specific interest:
 
