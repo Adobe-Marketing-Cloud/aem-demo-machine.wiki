@@ -1,4 +1,4 @@
-By selecting the "Demo (Sites)" scenario when building a new Demo configuration, your environment will be setup for fully fledged Sites demo, with sample sites and content.
+By selecting the "Sites" add-on when building a new Demo configuration, your environment will be setup for fully fledged Sites demo, with sample sites and content.
 
 For AEM 6.1 environments, the installation includes:
 * Latest Feature Pack for AEM Screen
