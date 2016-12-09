@@ -8,7 +8,7 @@ demo.dynamicmedia|false|when set to true automatically starts the image server u
 demo.assets.homepage|true|when set to true uses the Assets personalized home page for all users
 demo.assets.insights.install|false|when set to true configures the Assets Insights feature
 demo.assets.smarttags.install|false|when set to true configures the Assets Smart Tags feature
-demo.assets.smarttags.url|replacewithyourown|needs to point at the Smart Tag server (http://...)
+demo.assets.smarttags.url|replacewithyourown|needs to point at the Smart Tag server [VPN](https://wiki.corp.adobe.com/display/~lebescon/AEM+Demo+Machine)
 demo.ffmpeg.transcoding|false|when set to true enables transcoding of videos via FFMPEG (CPU intensive), otherwise the transcoding workflow step is deleted
 AdobeScene7.install|false|when set to true configures the [Dynamic Media](Integrations) cloud service
 AdobeScene7.registrationID|replaceWithYourOwnValue|registration ID for the Dynamic Media cloud service
