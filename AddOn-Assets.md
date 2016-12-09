@@ -1,5 +1,7 @@
 By selecting the "Assets" add-on when building a new Demo configuration, your environment will be setup for fully fledged Assets demo, with sample sites and content (as you long as you previously downloaded the "Assets demo add-on" also).
 
+Make sure you are downloading the latest Packages and Demo add-ons from the Add-ons / Assets menu. 
+
 The following properties are of specific interest:
 
 Property|Default Value|Description
