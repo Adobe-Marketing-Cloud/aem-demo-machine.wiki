@@ -62,10 +62,16 @@ Calendar, blog and analytics
 Here's an example of an end to end scenario to get a Demo Machine configured for demonstrating AEM Communities with the sample demo sites:
 
 1. Download the [AEM Demo Machine](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine)
-  1. It's better if you can clone it using Git, so that any changes or updates are kept in sync
+  1. It's better if you can clone it using GitHub, so that any changes or updates are kept in sync
+  2. Only follow the steps (2a-2e) below to setup GitHub Desktop app to keep updates on AEM Demo Machine in sync, between the GitHub repository and your local computer, otherwise if you are manually downloading AEM Demo Machine, can skip to Step#2 below.
+     a. Download GitHub Desktop (https://desktop.github.com), available for Mac and Windows
+     b. Sign into GitHub Desktop app (via Preferences>Accounts) and also sign in on GitHub.com where you download AEM Demo Machine from
+     c. On GitHub.com, where you download AEM Demo Machine, click on the green "close or download" button and click "Open in Desktop"
+     d. This should bring up GitHub desktop app and will ask you where you want to download AEM Demo Machine and then keep it in sync, choose the location on your computer where you want to install AEM Demo Machine and hit "Clone"
+     e. This should install and setup the clone of AEM Demo Machine on your local computer, once done, you should see a "Synch" button in GitHub Desktop app on the top right, which you can use from time to time to ensure AEM Demo Machine updates are synced to your local computer
 2. If you downloaded from GitHub rather than cloning, then extract the zip file
 3. Put an AEM license file under /dist/license folder and make sure it says “license-aem6.properties”.
-  1. (VPN) You can obtain the license file from this [internal link](https://wiki.day.com/content/wiki/Dev/Downloads/CQ5Downloads.html), or use one of your previous AEM instances you’re running on your machine to get the license file
+  1. (VPN) You can obtain the license file from this [internal link](https://wiki.day.com/content/wiki/Dev/Downloads/CQ5Downloads.html), or use one of your previous AEM instances you’re running on your machine to get the license file. Partners and system integrators can use their own license obtained as part of the development license or partner program.
 4. Run the AEM Demo Machine GUI by double-clicking in “demomachine.jar” in the extracted folder
 5. Go to “Infrastructure > All in one setup” and let it finish
   1. This is going to download roughly 500Mb of software, so a good quality Internet access is required
