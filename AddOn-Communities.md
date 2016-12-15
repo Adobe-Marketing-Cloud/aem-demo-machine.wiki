@@ -63,7 +63,7 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 
 1. Download the [AEM Demo Machine](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine)
   1. It's better if you can clone it using GitHub, so that any changes or updates are kept in sync  
-  2. Only follow the steps (2a-2e) below to setup GitHub Desktop app to keep updates on AEM Demo Machine in sync, between the GitHub repository and your local computer, otherwise if you are manually downloading AEM Demo Machine, can skip to Step#2 below
+  2. Only follow the steps (2a-2e) below to setup GitHub Desktop app to keep updates on AEM Demo Machine in sync, between the GitHub repository and your local computer, otherwise if you are manually downloading AEM Demo Machine, can skip to Step#2 below  
      a. Download GitHub Desktop (https://desktop.github.com), available for Mac and Windows  
      b. Sign into GitHub Desktop app (via Preferences>Accounts) and also sign in on GitHub.com where you download AEM Demo Machine from  
      c. On GitHub.com, where you download AEM Demo Machine, click on the green "close or download" button and click "Open in Desktop"  
