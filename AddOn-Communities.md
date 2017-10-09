@@ -78,16 +78,13 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
   2. Add the path to FFMPEG binaries {demomachinehome}/ffmpeg to your system PATH variable
   3. [Special instructions](Infrastructure) apply on Windows and Unix for MySQL
 6. (VPN) Setup the Marketing Cloud Integrations
-  1. Download [build-mac.properties](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=~lebescon&title=AEM+Demo+Machine)
-  2. Go to the section that says “Connecting to the Marketing Cloud”
-  3. Get the build-mac.properties file by clicking on step 1’s link “Marketing Cloud demo properties”
-  4. In the Demo Machine GUI, go to “New>Demo Properties”
-  5. Click on Load in the Demo Machine GUI
-  6. Browse and select the downloaded build-mac.properties file to load, once loaded you’ll see various properties checked
+  1. In the Demo Machine GUI, go to “New>Demo Properties”
+  2. Click on "One Click Setup"
+  3. Save your changes
 7. Now perform the following, to update some additional properties:
   1. set the “AdobeID.user” property to [your Adobe ID username or email address]
   2. set the “AdobeID.password” property to [your Adobe ID password]
-  3. set the "demo.communities.featurepack" property to the desired feature pack, e.g. "aem61-fp3" (without the double-quotes!) or "aem61-fp4" or "aem62-fp1"
+  3. set the "demo.communities.featurepack" property to the desired feature pack, e.g. "aem61-fp3" (without the double-quotes!) or "aem61-fp4" or "aem62-fp1" or "aem63-sp1"
   4. set the "demo.communities.enablement" property to "true" (without the double-quotes!)
 8. Hit save on the GUI window where properties are loaded and then hit apply
 9. Download latest hotfixes, without Step 7 you can't download the hotfixes
@@ -98,7 +95,7 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 12. In the Demo Machine GUI, go to New > Demo Environment
   1. demo config: Demo (Communities)
   2. topology: Author and Publish
-  3. aem/cq .jar: aem61.jar or aem62.jar
+  3. aem/cq .jar: aem61.jar or aem62.jar or aem63.jar
   4. micro-kernel: tarmk
   5. communities: MSRP if possible, or JSRP if not
 13. Wait for the build to complete - approximately 20 minutes.
