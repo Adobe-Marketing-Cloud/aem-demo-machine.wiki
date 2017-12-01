@@ -98,7 +98,7 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 7. Now perform the following, to update some additional properties:
   1. set the “AdobeID.user” property to [your Adobe ID username or email address]
   2. set the “AdobeID.password” property to [your Adobe ID password]
-  3. set the "demo.communities.featurepack" property to the desired feature pack, e.g. "aem61-fp3" (without the double-quotes!) or "aem61-fp4" or "aem62-fp1" or "aem63-sp1"
+  3. set the "demo.communities.featurepack" property to the desired feature pack, e.g. "aem61-fp7" (without the double-quotes!) or "aem62-fp3" - not necessariy for AEM 6.3 and AEM 6.4
   4. set the "demo.communities.enablement" property to "true" (without the double-quotes!)
 8. Hit save on the GUI window where properties are loaded and then hit apply
 9. Download latest hotfixes, without Step 7 you can't download the hotfixes
