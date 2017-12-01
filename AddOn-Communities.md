@@ -13,6 +13,7 @@ After the environment is setup, there are 4 demo sites that can be installed acc
   - we.retail.communities.ui.content-0.2.2.zip 
 - In /dist/samples/reference:
   - aem-communities-reference-0.2.2
+
 The links to the respecting GitHub projects are listed below.
 
 Property|Default Value|Description|Package
