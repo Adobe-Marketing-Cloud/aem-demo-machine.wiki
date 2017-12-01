@@ -105,15 +105,15 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
   1. Go to "Other > Download Latest Hotfixes (PackageShare)" in the Demo Machine GUI
 10. Download latest feature packs, without Step 7, you can’t download the packages 
   1. Go to “Add-ons > Communities>Download Packages (PackageShare)” in the Demo Machine GUI
-11. (VPN) Download AEM jar file by going to “Other>AEM & License files (VPN)>Download AEM 6.x” in the Demo Machine GUI (6.1, 6.2...)
+11. (VPN) Download AEM jar file by going to “Other>AEM & License files (VPN)>Download AEM 6.x” in the Demo Machine GUI (6.3 or beyond preferably)
 12. In the Demo Machine GUI, go to New > Demo Environment
   1. demo config: Demo (Communities)
   2. topology: Author and Publish
-  3. aem/cq .jar: aem61.jar or aem62.jar or aem63.jar
-  4. micro-kernel: tarmk
-  5. communities: MSRP if possible, or JSRP if not
-13. Wait for the build to complete - approximately 20 minutes.
-14. Check the main [Communities demo site](http://localhost:4503/content/sites/communities/en/forum.html) on the Publish instance.
+  3. aem/cq .jar: aem63.jar preferably (or aem62.jar or aem63.jar)
+  4. micro-kernel: TarMk
+  5. communities: MSRP recommended
+13. Wait for the build to complete - approximately 15 minutes.
+14. Check the main [Communities demo site](http://localhost:4503/content/we-retail/us/en.html) on the Publish instance.
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
 
