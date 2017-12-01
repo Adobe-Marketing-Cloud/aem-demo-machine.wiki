@@ -7,14 +7,20 @@ However, there are scenarios where more advanced AEM Communities demonstrations 
 
 By selecting the "Communities" add-on when building a new Demo configuration, your environment can be setup for there fully fledged Communities demos.
 
-After the environment is setup, there are 4 demo sites that can be installed according to the following demo.communities.* [Properties](Properties):
+After the environment is setup, there are 4 demo sites that can be installed according to the following demo.communities.* [Properties](Properties). You'll have to clone the associated Git project, build the Maven project, and place the resulting packages in a new /dist/samples/[demo name]/ folder, e.g.
+- In /dist/samples/we-retail:
+  - we.retail.communities.ui.apps-0.2.2.zip
+  - we.retail.communities.ui.content-0.2.2.zip 
+- In /dist/samples/reference:
+  - aem-communities-reference-0.2.2
+The links to the respecting GitHub projects are listed below.
 
 Property|Default Value|Description|Package
 --------|-------------|-----------|-------
-.samples.weretail|false|Recommended for all demos - A generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration site. Works with AEM 6.3 and beyond.
-.samples.communities|true|A generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/reference)
-.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM bundles to be setup first (download the Communities add-ons) 
-.samples.scoring|false|The reference Demo site for AEM Communities "Advanced gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced with VPN access)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/scoring)
+.samples.weretail|false|Recommended for all demos - A generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration site. Works with AEM 6.3 and beyond|[Link](https://github.com/Adobe-Marketing-Cloud/aem-sample-we-retail-communities)
+.samples.communities|true|A generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond|[Link](https://github.com/Adobe-Marketing-Cloud/aem-communities-samples/tree/master/reference)
+.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM bundles to be setup first (download the Communities add-ons)| [Link] (https://github.com/Adobe-Marketing-Cloud/aem-communities-samples/tree/master/enablement)
+.samples.scoring|false|The reference Demo site for AEM Communities "Advanced gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced with VPN access)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-communities-samples/tree/master/scoring)
 
 Note: If not using the AEM Demo Machine "Communities" addon, you can also manually upload the respective packages as regular AEM package, then double-click on the Home page under /content/sites to go through a setup wizard for your own AEM instances.
 
