@@ -104,9 +104,9 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 8. Hit save on the GUI window where properties are loaded and then hit apply
 9. for AEM 6.1 and AEM 6.2: download latest hotfixes, without Step 7 you can't download the hotfixes
    1. Go to "Other > Download Latest Hotfixes (PackageShare)" in the Demo Machine GUI
-10. Download latest feature packs, without Step 7, you can’t download the packages 
+9. Download latest feature packs, without Step 7, you can’t download the packages 
    1. Go to “Add-ons > Communities>Download Packages (PackageShare)” in the Demo Machine GUI
-11. (VPN) Download AEM jar file by going to “Other, AEM & License files (VPN)>Download AEM 6.x” in the Demo Machine GUI, select 6.3 if possible
+9. (VPN) Download AEM jar file by going to “Other, AEM & License files (VPN)>Download AEM 6.x” in the Demo Machine GUI, select 6.3 if possible
 12. Clone and build the We.Retail Communities source packags
    1. Clone the project at https://github.com/Adobe-Marketing-Cloud/aem-sample-we-retail-communities
    2. Run "mvn clean install" to build the project
