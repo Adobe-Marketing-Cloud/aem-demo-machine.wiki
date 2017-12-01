@@ -1,12 +1,19 @@
-By selecting the "Communities" add-on when building a new Demo configuration, your environment will be setup for fully fledged Communities demos, with sample sites and content.
+First note that starting with AEM 6.3, it is usually possible to demonstrate most of Communities with a standard QuickStart since the "Community" pages of the We.Retail reference implementation are making use of most features.
 
-4 demo sites can be configured according to the following demo.communities.* [Properties](Properties):
+However, there are scenarios where more advanced AEM Communities demonstrations are needed, especially:
+
+- When in need of a different SRP (e.g. MSRP, hence requires Mongo/SOLR)
+- When in need of demonstrating the "enablement" features with SCORM tracking (hence requires MySQL)
+
+By selecting the "Communities" add-on when building a new Demo configuration, your environment can be setup for there fully fledged Communities demos.
+
+After the environment is setup, there are 4 demo sites that can be installed according to the following demo.communities.* [Properties](Properties):
 
 Property|Default Value|Description|Package
 --------|-------------|-----------|-------
-.samples.weretail|false|Recommended for all demos - A generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration site. Works with AEM 6.2 and beyond. Requires the We.Retail packages. (ant download_weretail)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-sample-we-retail/releases)
+.samples.weretail|false|Recommended for all demos - A generic Demo site for AEM Communities, created as a sub-site for the AEM We.Retail demonstration site. Works with AEM 6.3 and beyond.
 .samples.communities|true|A generic Demo site for AEM Communities, created from a Community Site template leveraging all of the AEM Communities features. Works with AEM 6.1 and beyond|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/reference)
-.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM to be setup first|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/enablement)
+.samples.enablement|true|The reference Demo site for AEM Communities "Enablement" features. Works with AEM 6.1 FP1 and beyond. Requires MySQL and SCORM bundles to be setup first (download the Communities add-ons) 
 .samples.scoring|false|The reference Demo site for AEM Communities "Advanced gamification" features. Works with AEM 6.2 and beyond. Requires the Advanced Scoring packages (ant download_communities_advanced with VPN access)|[Link](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/tree/master/dist/community/scoring)
 
 Note: If not using the AEM Demo Machine "Communities" addon, you can also manually upload the respective packages as regular AEM package, then double-click on the Home page under /content/sites to go through a setup wizard for your own AEM instances.
@@ -16,8 +23,8 @@ In order to demonstrate the AEM Communities features, it is recommended to proce
 - Install the required [infrastructure](Infrastructure)
   - MongoDB and SOLR for MSRP (recommended Common Store)
   - MySQL and FFMEG for the Enablement features
-- Download the latest Feature Packs from the GUI
-  - Set the "demo.communities.featurepack" property to the desired Feature Pack, e.g. "aem61-fp4" or "aem62-fp1" as per the files downloaded under /dist/communities/featurepacks
+- Download the latest Communities Feature Packs from the GUI (will also download SCORM package)
+  - Optional since 6.3: Set the "demo.communities.featurepack" property to the desired Feature Pack, e.g. "aem61-fp4" or "aem62-fp1" as per the files downloaded under /dist/communities/featurepacks
 - Set the "demo.communities.enablement" property to "true" if needed
 
 ![](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/gui-download-communities-fp.png)
