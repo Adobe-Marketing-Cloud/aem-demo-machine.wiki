@@ -107,20 +107,20 @@ Here's an example of an end to end scenario to get a Demo Machine configured for
 9. Download latest feature packs, without Step 7, you can’t download the packages 
    1. Go to “Add-ons > Communities>Download Packages (PackageShare)” in the Demo Machine GUI
 9. (VPN) Download AEM jar file by going to “Other, AEM & License files (VPN)>Download AEM 6.x” in the Demo Machine GUI, select 6.3 if possible
-12. Clone and build the We.Retail Communities source packags
+9. Clone and build the We.Retail Communities source packags
    1. Clone the project at https://github.com/Adobe-Marketing-Cloud/aem-sample-we-retail-communities
    2. Run "mvn clean install" to build the project
    3. Move the generated .zip files from the project /target subfolder to a new /dist/samples/we-retail folder
       1. we.retail.communities.ui.apps-0.2.2.zip
       1. we.retail.communities.ui.content-0.2.2.zip 
-12. In the Demo Machine GUI, go to New > Demo Environment
+9. In the Demo Machine GUI, go to New > Demo Environment
    1. Demo Addons: Integrations + Communities + We.Retail, 3 options selected
    2. Topology: 1A + 1P (Standard)
    3. Application: aem63.jar preferably (or aem62.jar or aem63.jar)
    4. Micro-kernel: TarMk
    5. Communities: MSRP
-13. Wait for the build to complete - approximately 15 minutes.
-14. Check the main [Communities demo site](http://localhost:4503/content/we-retail/us/en.html) on the Publish instance.
+9. Wait for the build to complete - approximately 15 minutes.
+9. Check the main [Communities demo site](http://localhost:4503/content/we-retail/us/en.html) on the Publish instance.
 
 (VPN): Make sure you are on the Adobe VPN before starting this download. If you do not have access to the Adobe VPN, replace these steps accordingly.
 
