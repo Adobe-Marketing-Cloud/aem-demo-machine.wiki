@@ -7,7 +7,7 @@ Built using Apache ANT, the AEM Demo Machine accepts a number of [properties](Pr
 
 The AEM Demo Machine was tested successfully with CQ 5.5, CQ 5.6.1, AEM 6.0, AEM 6.1, AEM 6.2, AEM 6.3 and current internal 6.4 snapshots, on Windows, OS X, Linux and Docker.
 
-#Introduction
+# Introduction
 Click here to view an introduction video to the AEM Demo Machine (13 minutes)
 [![Introduction Video](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/blob/master/doc/screenshots/demomachine.png)](https://youtu.be/zEE_zkR9fVQ)
 
@@ -37,7 +37,8 @@ The AEM Demo Machine can be experienced from a Graphical User Interface or via C
 4. Configure your personal [properties](Properties), especially
   1. The AdobeID.user and AdobeID.password properties for downloads from PackageShare
   2. The demo.admin.* properties with your first name, last name, short bio and profile picture
-  3. The [integrations](Integrations) properties for Analytics, Target, Social, etc.
+  3. For users with Adobe VPN access, setup the Adobe-only properties (one click setup from the properties window) 
+  4. The [integrations](Integrations) properties for Analytics, Target, Social, etc.
 5. Use the "New / Demo Environment" menu option to create your first demo environment!
 
 [See a detailed walkthrough for the AEM Communities demo scenarios](https://github.com/Adobe-Marketing-Cloud/aem-demo-machine/wiki/Scenario-Communities#detailed-installation-walkthrough)
